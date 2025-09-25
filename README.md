@@ -1,1 +1,1 @@
-# workshop-unet-segmentation
+# Worskshop U-Net Image Segmentation
